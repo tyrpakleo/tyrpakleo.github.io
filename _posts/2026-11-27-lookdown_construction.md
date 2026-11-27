@@ -1,3 +1,9 @@
+---
+layout: default
+title: Lookdown Construction
+permalink: /lookdown_construction.html
+description: Notes on the lookdown construction.
+---
 # This is the lookdown construction page
 Let us discuss an example before moving on to the theory. Let us consider the Fleming-Viot process on $\R$ with mutation. 
     We have $N$ particles living on $\R$, with locations $(Y_1(t),...,Y_N(t)$ at time $t=0$. We fix a $\gamma\in[0,1]$.
