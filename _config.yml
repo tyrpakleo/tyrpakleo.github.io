@@ -1,0 +1,19 @@
+title: Leo Tyrpak
+description: Probability, Statistics and Machine Learning
+url: "https://tyrpakleo.github.io"
+
+markdown: kramdown
+
+kramdown:
+  math_engine: mathjax
+
+exclude:
+  - PLAN.md
+  - PLAN.pdf
+  - README.md
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
