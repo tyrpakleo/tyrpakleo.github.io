@@ -1,0 +1,11 @@
+# Private website planning
+/PLAN.md
+/PLAN.pdf
+
+# Jekyll-generated files
+/_site/
+/.jekyll-cache/
+/.jekyll-metadata
+/.sass-cache/
+/.bundle/
+/vendor/bundle/
