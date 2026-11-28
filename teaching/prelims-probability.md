@@ -8,7 +8,7 @@ permalink: /teaching/prelims-probability.html
 
 # Prelims Probability: Extra Questions and Notes
 
-Notes and extra questions for Oxford Prelims Probability. References to Grimmett are to *Probability and Random Processes* (or *One Thousand Exercises in Probability* by Grimmett and Stirzaker, as used on the problem sheets).
+Notes and extra questions for [Oxford Prelims Probability](https://courses.maths.ox.ac.uk/course/view.php?id=6537). References to Grimmett are to *Probability and Random Processes* (or *One Thousand Exercises in Probability* by Grimmett and Stirzaker, as used on the problem sheets).
 
 ## Graph Theory (Sheet 1, 2025)
 
@@ -30,9 +30,9 @@ Reference book: Béla Bollobás, [Modern Graph Theory](https://liutianren.com/di
 
 ## Problem Sheets (Sheets 1–8)
 
-### Sheet 1: Recap school probability
+### Sheet 1: Recap
 
-From Grimmett:
+#### Grimmett:
 
 - Q 1.2 (all)
 - Q 1.3.1, 1.3.6, 1.3.7
@@ -48,11 +48,11 @@ From Grimmett:
   - Prove that if $$\{A_i : i \in I\}$$ are independent then $$\p{\bigcap_{i \geq 1} A_i} = \prod_{i \geq 1} \p{A_i}$$.
   - Using the Euler product equality $$\sum_{n \geq 1} \frac{1}{n^s} = \prod_{p \text{ prime}} \left(1 - \frac{1}{p^s}\right)^{-1}$$, prove there are infinitely many primes.
 
-From Grimmett:
+#### Grimmett:
 
 - Q 1.5.2–1.5.5, 1.5.7, 1.5.9
 
-### Sheet 3: Some analysis
+### Sheet 3: Analysis
 
 #### Notes
 
@@ -84,7 +84,7 @@ From Grimmett:
 - **Q4(a, b)**: Generalise $$X, Y$$ to $$X \sim \mathrm{Geo}(p)$$ and $$Y \sim \mathrm{Geo}(q)$$.
 - Reprove **Q6** carefully, saying which axioms you use.
 
-From Grimmett:
+#### Grimmett:
 
 - All of Section 3.2 and 3.3
 
@@ -133,7 +133,7 @@ Sheet 3 Question 6 asks how long you have to wait on average to see 2 heads in a
 - **Q2**: Is there a normalising constant for $$x^\alpha (1-x)^\beta$$ for $$x \in (0,1)$$? If so, find it.
 - **Q3**: Find $$\E{U^k}$$ and $$\E{\exp(\lambda U)}$$.
 
-From Grimmett:
+#### Grimmett:
 
 - All of 4.1, 4.3
 
@@ -241,5 +241,5 @@ Sheet 5 Question 4 asks for the probability generating function (PGF) of a Geome
 
 ### General puzzles and brainteasers
 
-- *(From Joost)* You are given a biased coin, but you do not know the heads probability. How do you use this to sample a fair coin? (Discuss optimality, expected number of tosses, etc.)
+- You are given a biased coin, but you do not know the heads probability. How do you use this to sample a fair coin? (Discuss optimality, expected number of tosses, etc.)
 - You are given a fair coin and a number $$p \in (0, 1)$$. How can you use the fair coin to generate a biased coin with probability $$p$$ using only finitely many flips on average? (Discuss optimality, expected number of flips, etc.)
