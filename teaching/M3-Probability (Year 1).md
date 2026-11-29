@@ -170,6 +170,8 @@ This is also called probabilistic combinatorics. Let $$G = (V, E)$$ be a finite 
 
 2. For any $$W \subseteq V$$ and edge $$e \in E$$, define $$\mathbf{1}_W(e) = 1$$ if $$e$$ connects $$W$$ and $$W^c$$ (and $$0$$ otherwise). If $$N_W = \sum_{e \in E} \mathbf{1}_W(e)$$, prove that there exists $$W$$ such that $$N_W \geq \frac{1}{2}\lvert E\rvert$$.
 
+Another construction in probabilistic combinatorics is to form a random subgraph $$G'$$ of $$G$$ by including each edge independently with probability $$p \in (0,1)$$.
+
 ### Analysis, MGFs, and PGFs
 
 1. Prove **Bonferroni's inequality**:
@@ -198,7 +200,7 @@ Sheet 3 Question 5 asks you to prove that $$\E{\exp(tX)} = \exp(\lambda(e^t - 1)
 - For constants $$a, b$$, what is the MGF of $$Z_1 = aX + b$$?
 - If $$X, Y$$ are independent, what is the MGF of $$Z_2 = X + Y$$?
 - Can you construct an example of a random variable where $$\E{\exp(tX)} = \infty$$ for all $$t \neq 0$$?
-- By differentiating (setting aside the analytical justification for later), relate the moments $$\E{X^k}$$ to the MGF, and use this to find expressions for the mean and variance of $$X$$. Check these on the distributions above.
+- The first moment is the mean $$\E{X}$$, and the second moment is $$\E{X^2}$$. By differentiating the MGF (setting aside the analytical justification for later), relate the moments $$\E{X^k}$$ to the MGF, and use this to find expressions for the mean and variance of $$X$$. Check these on the distributions above.
 - Prove that for all $$t \geq 0$$,
 
   $$
@@ -230,5 +232,5 @@ Sheet 5 Question 4 asks for the probability generating function (PGF) of a Geome
 
 ### General puzzles and brainteasers
 
-- You are given a biased coin, but you do not know the heads probability. How do you use this to sample a fair coin? (Discuss optimality, expected number of tosses, etc.)
-- You are given a fair coin and a number $$p \in (0, 1)$$. How can you use the fair coin to generate a biased coin with probability $$p$$ using only finitely many flips on average? (Discuss optimality, expected number of flips, etc.)
+- **From Joost**. You are given a biased coin, but you do not know the heads probability. How do you use it to sample a fair coin? Discuss optimality and the expected number of tosses.
+- You are given a fair coin and a number $$p \in (0, 1)$$. How can you use the fair coin to generate a biased coin with probability $$p$$ using finitely many flips on average? Discuss optimality and whether you can guarantee a fixed upper bound on the number of flips.

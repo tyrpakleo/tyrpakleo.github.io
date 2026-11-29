@@ -16,7 +16,7 @@ permalink: /teaching/statistics.html
 
 ### Helpful notes and references
 
-- **Asymptotic normality of the MLE**: Why does the maximum likelihood estimator satisfy $$\hat{\theta} \sim \cN\left(\theta, \frac{1}{I(\theta)}\right)$$ asymptotically? A clear derivation can be found in [Asymptotic Normality of MLE (Gregory Gundersen)](https://gregorygundersen.com/blog/2019/11/28/asymptotic-normality-mle/).
+- **Asymptotic normality of the MLE**: Why, under suitable regularity conditions, does $$\sqrt{n}(\hat{\theta}_n-\theta)$$ converge in distribution to $$\cN(0, 1/I_1(\theta))$$, where $$I_1(\theta)$$ is the Fisher information in one observation? A derivation can be found in [Asymptotic Normality of MLE (Gregory Gundersen)](https://gregorygundersen.com/blog/2019/11/28/asymptotic-normality-mle/).
 - **Delta method**: How can we justify the delta method rigorously? It states that if a random sample (or estimator) is asymptotically normal, then applying a $$C^1$$ function preserves asymptotic normality; see Section 5.5.4 of Casella and Berger (p. 240).
 - **Order statistics expectation**: Are there nice proofs that the $$r$$-th order statistic of $$n$$ i.i.d. $$\mathrm{Uniform}(0,1)$$ random variables satisfies $$\E{X_{(r)}} = \frac{r}{n+1}$$?
 - **Cramér–Rao bound**: A proof and explanation can be found on [Wikipedia: Cramér–Rao bound](https://en.wikipedia.org/wiki/Cram%C3%A9r%E2%80%93Rao_bound#A_standalone_proof_for_the_general_scalar_case) or Theorem 7.3.9 (Cramér–Rao Inequality) on p. 335 of Casella and Berger. This says that for an unbiased estimator, its variance is bounded below by $$1$$ over the Fisher information, implying that the MLE is asymptotically unbiased with asymptotically optimal variance. The problems on this sheet build towards this result.
@@ -31,7 +31,7 @@ permalink: /teaching/statistics.html
   $$
 
   where $$l(X;\theta)$$ is the log-likelihood.
-- **Q2**: Which of the $$r$$ order statistics has the highest and lowest variance? Prove that the variance is uniformly bounded by $$\frac{1}{4n}$$, which justifies approximating quantiles by their mean. What is the covariance $$\operatorname{Cov}(X_{(i)}, X_{(j)})$$ of two order statistics? Section 5.4 of Casella and Berger deals with order statistics and derives the joint density of two order statistics.
+- **Q2**: Which order statistics of the uniform sample have the highest and lowest variance? Prove that the variance is uniformly bounded by $$\frac{1}{4n}$$, which justifies approximating quantiles by their mean. What are the covariance and correlation of two order statistics $$X_{(i)}$$ and $$X_{(j)}$$? Section 5.4 of Casella and Berger deals with order statistics and derives the joint density of two order statistics.
 
 ## Probability prerequisites
 
