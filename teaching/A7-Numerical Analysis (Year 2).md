@@ -10,6 +10,8 @@ permalink: /teaching/numerical-analysis.html
 
 These are notes and extra questions for the Part A (second year) course *Numerical Analysis* taught in Hilary term (January–March) in Oxford.
 
+Try the [interactive Newton’s method demo]({{ '/projects/newtons-method/' | relative_url }}) to see how the starting point affects convergence.
+
 ## Recommended textbook
 
 - Endre Süli and David F. Mayers, *An Introduction to Numerical Analysis*, Cambridge University Press (2006).

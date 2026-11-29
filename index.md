@@ -14,6 +14,7 @@ I am particularly interested in interacting particle systems, mathematical popul
 
 - [Research]({{ '/research.html' | relative_url }}) — research interests, publications and ongoing projects.
 - [Teaching]({{ '/teaching.html' | relative_url }}) — teaching and mathematical learning resources.
+- [Projects]({{ '/projects/' | relative_url }}) — interactive mathematics demos and their source code.
 - [Blog]({{ '/blog.html' | relative_url }}) — mathematical notes and articles on probability, statistics and machine learning.
 - [CV]({{ '/cv.html' | relative_url }}) — academic and professional background.
 

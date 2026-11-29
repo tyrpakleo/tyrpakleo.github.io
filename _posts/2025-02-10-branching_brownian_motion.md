@@ -25,19 +25,21 @@ These notes are adapted from a talk on Brownian motion, branching processes, bra
 Brownian motion describes the random continuous trajectory of a particle diffusing in a medium, arising as the scaling limit of a symmetric random walk.
 
 <figure>
-  <video controls preload="metadata">
+  <video controls playsinline preload="metadata" width="640" height="480"
+         poster="{{ '/assets/blog/branching-bm/BM1d.jpg' | relative_url }}" aria-label="One-dimensional Brownian motion">
     <source src="{{ '/assets/blog/branching-bm/BM1d.mp4' | relative_url }}" type="video/mp4">
-    Your browser does not support the video tag.
+    <source src="{{ '/assets/blog/branching-bm/BM1d.webm' | relative_url }}" type="video/webm">
   </video>
-  <figcaption>Simulation of 1D Brownian motion.</figcaption>
+  <figcaption>Simulation of 1D Brownian motion. <a href="{{ '/assets/blog/branching-bm/BM1d.mp4' | relative_url }}">Open video</a></figcaption>
 </figure>
 
 <figure>
-  <video controls preload="metadata">
+  <video controls playsinline preload="metadata" width="640" height="480"
+         poster="{{ '/assets/blog/branching-bm/BM2d.jpg' | relative_url }}" aria-label="Two-dimensional Brownian motion">
     <source src="{{ '/assets/blog/branching-bm/BM2d.mp4' | relative_url }}" type="video/mp4">
-    Your browser does not support the video tag.
+    <source src="{{ '/assets/blog/branching-bm/BM2d.webm' | relative_url }}" type="video/webm">
   </video>
-  <figcaption>Simulation of 2D Brownian motion.</figcaption>
+  <figcaption>Simulation of 2D Brownian motion. <a href="{{ '/assets/blog/branching-bm/BM2d.mp4' | relative_url }}">Open video</a></figcaption>
 </figure>
 
 ### Definition and Donsker's invariance principle
@@ -126,11 +128,12 @@ Combining spatial diffusion with binary branching gives **branching Brownian mot
 - The total particle count $$N_t$$ at time $$t$$ is a Yule process.
 
 <figure>
-  <video controls preload="metadata">
+  <video controls playsinline preload="metadata" width="640" height="480"
+         poster="{{ '/assets/blog/branching-bm/BBM.jpg' | relative_url }}" aria-label="Branching Brownian motion">
     <source src="{{ '/assets/blog/branching-bm/BBM.mp4' | relative_url }}" type="video/mp4">
-    Your browser does not support the video tag.
+    <source src="{{ '/assets/blog/branching-bm/BBM.webm' | relative_url }}" type="video/webm">
   </video>
-  <figcaption>Simulation of 1D branching Brownian motion.</figcaption>
+  <figcaption>Simulation of 1D branching Brownian motion. <a href="{{ '/assets/blog/branching-bm/BBM.mp4' | relative_url }}">Open video</a></figcaption>
 </figure>
 
 ---

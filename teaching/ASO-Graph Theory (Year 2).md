@@ -10,6 +10,8 @@ permalink: /teaching/graph-theory.html
 
 Notes and extra questions for Sheet 1 (2025) of [Prelims Probability]({{ '/teaching/prelims-probability.html' | relative_url }}).
 
+Explore connected components on a square lattice in the [bond percolation demo]({{ '/projects/percolation/' | relative_url }}).
+
 Reference book: Béla Bollobás, [Modern Graph Theory](https://liutianren.com/discrete/ref/Probabilistic%20Method/Modern%20Graph%20Theory%20(B%C3%A9la%20Bollob%C3%A1s).pdf).
 
 ## Notes

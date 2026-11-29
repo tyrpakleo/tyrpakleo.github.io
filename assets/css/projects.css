@@ -1,0 +1,166 @@
+.project-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+    gap: 1rem;
+    margin-block: 1.5rem;
+}
+
+.project-list article,
+.demo {
+    border: 1px solid #d8e1e7;
+    border-radius: 12px;
+    background: #f8fafb;
+    padding: clamp(0.75rem, 3vw, 1.25rem);
+}
+
+.project-list h2 {
+    font-size: 1.3rem;
+    margin: 0 0 0.45rem;
+}
+
+.project-list p {
+    margin: 0;
+}
+
+.demo-controls,
+.demo-actions,
+.demo-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.demo-controls {
+    align-items: end;
+}
+
+.demo-control {
+    display: grid;
+    gap: 0.2rem;
+}
+
+.probability-control {
+    flex: 1 1 12rem;
+}
+
+.probability-label {
+    display: flex;
+    align-items: baseline;
+    gap: 0.25em;
+}
+
+.probability-control output {
+    margin-inline-start: auto;
+    font-variant-numeric: tabular-nums;
+}
+
+.demo input,
+.demo select,
+.demo button {
+    accent-color: #24578a;
+    color: inherit;
+    font: inherit;
+}
+
+.demo input[type="number"],
+.demo select,
+.demo button {
+    box-sizing: border-box;
+    min-height: 2.5rem;
+    padding: 0.25rem 0.6rem;
+    border: 1px solid #8d9eae;
+    border-radius: 6px;
+    background: #fff;
+}
+
+.demo input[type="number"] {
+    width: 8rem;
+}
+
+.demo input[type="range"] {
+    width: 100%;
+    min-height: 2.5rem;
+    margin: 0;
+}
+
+.demo button {
+    cursor: pointer;
+}
+
+.demo button:not(:disabled):hover {
+    background: #e9f1f7;
+}
+
+.demo button:disabled {
+    cursor: default;
+    opacity: 0.55;
+}
+
+.demo :focus-visible {
+    outline: 2px solid #24578a;
+    outline-offset: 2px;
+}
+
+.demo-figure {
+    margin: 1rem 0 0;
+}
+
+.demo-figure canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: #fff;
+    border-radius: 6px;
+}
+
+.percolation-grid {
+    aspect-ratio: 1;
+}
+
+.newton-plot {
+    aspect-ratio: 720 / 440;
+    min-height: 210px;
+}
+
+.demo-legend {
+    column-gap: 1.25rem;
+    row-gap: 0.15rem;
+    text-align: left;
+}
+
+.demo-legend span::before {
+    display: inline-block;
+    width: 1rem;
+    margin-right: 0.4rem;
+    border-top: 3px solid #24578a;
+    vertical-align: middle;
+    content: "";
+}
+
+.demo-legend .legend-crossing::before {
+    border-color: #a74412;
+}
+
+.demo-result {
+    min-height: 1.75em;
+    margin: 0.65rem 0;
+    font-variant-numeric: tabular-nums;
+}
+
+.demo-table {
+    margin-top: 0.65rem;
+    overflow-x: auto;
+}
+
+.demo table {
+    width: 100%;
+    border-collapse: collapse;
+    font-variant-numeric: tabular-nums;
+}
+
+.demo th,
+.demo td {
+    padding: 0.25rem 0.65rem;
+    border-bottom: 1px solid #d8e1e7;
+    text-align: right;
+}

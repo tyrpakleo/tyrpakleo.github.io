@@ -8,6 +8,9 @@
   <title>{{ page.title }} | {{ site.title }}</title>
 
   <link rel="stylesheet" href="/assets/css/style.css">
+  {% if page.project %}
+  <link rel="stylesheet" href="{{ '/assets/css/projects.css' | relative_url }}">
+  {% endif %}
 
   <script>
     window.MathJax = {
@@ -75,6 +78,7 @@
   <a href="/">Home</a>
   <a href="/research.html">Research</a>
   <a href="/teaching.html">Teaching</a>
+  <a href="{{ '/projects/' | relative_url }}">Projects</a>
   <a href="/blog.html">Blog</a>
   <a href="/cv.html">CV</a>
 </nav>

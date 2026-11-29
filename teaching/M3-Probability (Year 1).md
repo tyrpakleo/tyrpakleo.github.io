@@ -10,7 +10,7 @@ permalink: /teaching/prelims-probability.html
 
 Notes and extra questions for [Oxford Prelims Probability](https://courses.maths.ox.ac.uk/course/view.php?id=6537). References to Grimmett are to *Probability and Random Processes* (or *One Thousand Exercises in Probability* by Grimmett and Stirzaker, as used on the problem sheets).
 
-[Problem sheets](#problem-sheets) · [Topic extensions](#topic-extensions) · [Graph Theory (Sheet 1, 2025)]({{ '/teaching/graph-theory.html' | relative_url }})
+[Problem sheets](#problem-sheets) · [Topic extensions](#topic-extensions) · [Graph Theory (Sheet 1, 2025)]({{ '/teaching/graph-theory.html' | relative_url }}) · [Bond percolation demo]({{ '/projects/percolation/' | relative_url }})
 
 ## Problem Sheets
 
