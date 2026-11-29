@@ -10,25 +10,9 @@ permalink: /teaching/prelims-probability.html
 
 Notes and extra questions for [Oxford Prelims Probability](https://courses.maths.ox.ac.uk/course/view.php?id=6537). References to Grimmett are to *Probability and Random Processes* (or *One Thousand Exercises in Probability* by Grimmett and Stirzaker, as used on the problem sheets).
 
-## Graph Theory (Sheet 1, 2025)
+[Problem sheets](#problem-sheets) · [Topic extensions](#topic-extensions) · [Graph Theory (Sheet 1, 2025)]({{ '/teaching/graph-theory.html' | relative_url }})
 
-Reference book: Béla Bollobás, [Modern Graph Theory](https://liutianren.com/discrete/ref/Probabilistic%20Method/Modern%20Graph%20Theory%20(B%C3%A9la%20Bollob%C3%A1s).pdf).
-
-### Notes
-
-- **Question 10**: The answer can be found in the book; it is called Mantel's theorem and is a nice application of Cauchy–Schwarz. This is developed further in Chapter 4.
-
-### Extra questions
-
-- Prove that if all vertices of a graph have even degree then the graph contains a cycle. Extend this by induction to prove that the graph can be decomposed as a union of edge-disjoint cycles. Use this to prove that the graph has an Euler tour if $$G$$ is connected.
-- Prove the following procedure works to get a minimum-cost spanning tree: consider the whole graph and order the edges from most to least expensive, successively removing edges in order (from most to least) while keeping the graph connected. Prove the result is a minimum-cost spanning tree.
-- Prove that $$G$$ contains no triangle if it is 2-colourable (i.e., vertices can be coloured with only 2 colours such that no adjacent vertices have the same colour). Prove that a graph is 2-colourable if and only if it is bipartite (i.e., it can be partitioned into 2 sets of vertices such that there are only edges between the sets and not within them).
-- Do Question 10 and then extend to the case of not containing $$K_4$$, the complete graph on 4 vertices.
-- Do the questions in Chapter 1 of *Modern Graph Theory* and read the relevant sections (especially Q1–12).
-
----
-
-## Problem Sheets (Sheets 1–8)
+## Problem Sheets
 
 ### Sheet 1: Recap
 
@@ -46,7 +30,12 @@ Reference book: Béla Bollobás, [Modern Graph Theory](https://liutianren.com/di
 - **Q6 extra**:
   - Prove that if $$\{A_i : i \in I\}$$ are independent then $$\{A_i^c : i \in I\}$$ are independent.
   - Prove that if $$\{A_i : i \in I\}$$ are independent then $$\p{\bigcap_{i \geq 1} A_i} = \prod_{i \geq 1} \p{A_i}$$.
-  - Using the Euler product equality $$\sum_{n \geq 1} \frac{1}{n^s} = \prod_{p \text{ prime}} \left(1 - \frac{1}{p^s}\right)^{-1}$$, prove there are infinitely many primes.
+  - Use the Euler product identity for $$s > 1$$ to prove that there are infinitely many primes.
+
+    $$
+    \sum_{n \geq 1} \frac{1}{n^s}
+      = \prod_{p \text{ prime}} \left(1 - \frac{1}{p^s}\right)^{-1}.
+    $$
 
 #### Grimmett:
 
@@ -101,7 +90,7 @@ Reference book: Béla Bollobás, [Modern Graph Theory](https://liutianren.com/di
 
 - **Q1, 2, 3, 5, 6**: Draw the associated Markov chain. What are the absorbing states, equilibrium distributions, and transition matrices for each?
 - **Q1**: Consider the same question on a square, pentagon, and then an $$n$$-gon — what do you get?
-- **Q3**: Consider the same question with probability $$p$$ of winning $$£1$$ and probability $$1-p$$ of losing $$£1$$. What about probability $$1/3$$ of getting $$\{-1, 1, 2\}$$ after each round?
+- **Q3**: Consider the same question with probability $$p$$ of winning £1 and probability $$1-p$$ of losing £1. What about probability $$1/3$$ of getting $$\{-1, 1, 2\}$$ after each round?
 - **Q5**: Consider the same question with probability $$p$$ of Heads. Can we characterise the distribution of $$Y$$ easily?
 - **Q6**: Suppose we consider this question on an undirected graph, moving along an edge to a neighbour at each step (in Q6 the graph is a cycle). Prove that if the distribution of the last vertex to be visited is uniform, then the graph is a cycle or a complete graph.
 
@@ -154,9 +143,9 @@ Sheet 3 Question 6 asks how long you have to wait on average to see 2 heads in a
 
 Suppose $$X_1, \dots, X_n$$ are i.i.d. with $$\E{X_1} = 0$$, and let $$S_n = X_1 + \dots + X_n$$.
 
-- Suppose $$\E{|X_1|^k} < \infty$$ for $$k \in \N$$. What is $$\E{S_n^k}$$? What is $$M_{S_n}(t)$$ in terms of $$M_{X_1}(t)$$?
+- Suppose $$\E{\lvert X_1\rvert^k} < \infty$$ for $$k \in \N$$. What is $$\E{S_n^k}$$? What is $$M_{S_n}(t)$$ in terms of $$M_{X_1}(t)$$?
 - Calculate $$\E{N^k}$$ where $$N \sim \cN(0, 1)$$.
-- Now suppose $$\E{X_1} = 0$$, $$\E{X_1^2} = 1$$, and $$\E{|X_1|^k} < \infty$$. Let $$\alpha_{n,k} = \E{\left(\frac{S_n}{\sqrt{n}}\right)^k}$$. Prove that $$\lim_{n\to\infty} \alpha_{n,k} = \E{N^k}$$.
+- Now suppose $$\E{X_1} = 0$$, $$\E{X_1^2} = 1$$, and $$\E{\lvert X_1\rvert^k} < \infty$$. Let $$\alpha_{n,k} = \E{\left(\frac{S_n}{\sqrt{n}}\right)^k}$$. Prove that $$\lim_{n\to\infty} \alpha_{n,k} = \E{N^k}$$.
 
 This goes towards proving the Central Limit Theorem via the **method of moments**, which also appears in the 4th-year course Random Matrix Theory and in Terence Tao's [Topics in Random Matrix Theory](https://terrytao.wordpress.com/wp-content/uploads/2011/02/matrix-book.pdf).
 
@@ -179,7 +168,7 @@ This is also called probabilistic combinatorics. Let $$G = (V, E)$$ be a finite 
    \alpha(G) \geq \sum_{v \in V} \frac{1}{d_v + 1}.
    $$
 
-2. For any $$W \subseteq V$$ and edge $$e \in E$$, define $$\mathbf{1}_W(e) = 1$$ if $$e$$ connects $$W$$ and $$W^c$$ (and $$0$$ otherwise). If $$N_W = \sum_{e \in E} \mathbf{1}_W(e)$$, prove that there exists $$W$$ such that $$N_W \geq \frac{1}{2}|E|$$.
+2. For any $$W \subseteq V$$ and edge $$e \in E$$, define $$\mathbf{1}_W(e) = 1$$ if $$e$$ connects $$W$$ and $$W^c$$ (and $$0$$ otherwise). If $$N_W = \sum_{e \in E} \mathbf{1}_W(e)$$, prove that there exists $$W$$ such that $$N_W \geq \frac{1}{2}\lvert E\rvert$$.
 
 ### Analysis, MGFs, and PGFs
 
@@ -200,12 +189,12 @@ This is also called probabilistic combinatorics. Let $$G = (V, E)$$ be a finite 
 Sheet 3 Question 5 asks you to prove that $$\E{\exp(tX)} = \exp(\lambda(e^t - 1))$$ for $$X \sim \mathrm{Poisson}(\lambda)$$. We write $$M_X(t) = \E{\exp(tX)}$$ for the moment generating function (MGF) at $$t$$, a powerful analytical tool for concentration inequalities and uniqueness of distributions.
 
 - Calculate the MGF of:
-  1. $$\mathrm{Geo}(p)$$
-  2. $$\mathrm{Ber}(p)$$
-  3. $$\mathrm{Uniform}\{1, \dots, n\}$$
-  4. $$\mathrm{Bin}(n, p)$$
-  5. $$\mathrm{Exp}(\lambda)$$
-  6. $$\cN(\mu, \sigma^2)$$
+  1. \$$\mathrm{Geo}(p)$$
+  2. \$$\mathrm{Ber}(p)$$
+  3. \$$\mathrm{Uniform}\{1, \dots, n\}$$
+  4. \$$\mathrm{Bin}(n, p)$$
+  5. \$$\mathrm{Exp}(\lambda)$$
+  6. \$$\cN(\mu, \sigma^2)$$
 - For constants $$a, b$$, what is the MGF of $$Z_1 = aX + b$$?
 - If $$X, Y$$ are independent, what is the MGF of $$Z_2 = X + Y$$?
 - Can you construct an example of a random variable where $$\E{\exp(tX)} = \infty$$ for all $$t \neq 0$$?
@@ -230,10 +219,10 @@ Sheet 3 Question 5 asks you to prove that $$\E{\exp(tX)} = \exp(\lambda(e^t - 1)
 Sheet 5 Question 4 asks for the probability generating function (PGF) of a Geometric distribution.
 
 - Calculate the PGF of:
-  1. $$\mathrm{Ber}(p)$$
-  2. $$\mathrm{Bin}(n, p)$$
-  3. $$\mathrm{Poisson}(\lambda)$$
-  4. $$\mathrm{Uniform}\{1, \dots, n\}$$
+  1. \$$\mathrm{Ber}(p)$$
+  2. \$$\mathrm{Bin}(n, p)$$
+  3. \$$\mathrm{Poisson}(\lambda)$$
+  4. \$$\mathrm{Uniform}\{1, \dots, n\}$$
   5. $$\mathrm{Negative\ Binomial}(r, p)$$ with PMF $$p_k = \binom{k+r-1}{k}(1-p)^k p^r$$
 - For constants $$a, b$$, what is the PGF of $$Z_1 = aX + b$$?
 - If $$X, Y$$ are independent, what is the PGF of $$Z_2 = X + Y$$?
